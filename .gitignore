@@ -1,0 +1,11 @@
+node_modules/
+.tmp/
+*.bak*
+*.tmp
+*.tgz
+*.log
+.env*
+*.jsonl
+识海/
+data/
+.DS_Store

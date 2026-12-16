@@ -1,0 +1,61 @@
+{
+  "name": "mind-sea",
+  "version": "0.2.1",
+  "description": "识海 · 零依赖的 Node.js 对话记忆引擎，支持分层遗忘、召回巩固和证据追踪。",
+  "keywords": [
+    "memory",
+    "memory-decay",
+    "forgetting-curve",
+    "memory-tier",
+    "llm",
+    "agent",
+    "chatbot",
+    "rag",
+    "cognitive",
+    "识海",
+    "记忆"
+  ],
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.mjs"
+    },
+    "./store": {
+      "types": "./types/store.d.ts",
+      "default": "./src/store.mjs"
+    },
+    "./memory": "./src/memory.mjs",
+    "./evidence": "./src/evidence.mjs",
+    "./params": "./src/params.mjs",
+    "./prompt": "./src/prompt.mjs",
+    "./text": "./src/text.mjs",
+    "./kind": "./src/kind.mjs",
+    "./xinguang": "./src/xinguang.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/",
+    "types/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "tests/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "demo": "node examples/demo.mjs",
+    "test": "node examples/selftest.mjs && node tests/test_mind.mjs && node tests/test_tier.mjs && node tests/recovery.mjs",
+    "prepublishOnly": "npm test",
+    "bench": "node tests/benchmark.mjs"
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
